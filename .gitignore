@@ -1,0 +1,20 @@
+# IDEs y archivos de sistema
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Spring Boot (kakebo_server)
+kakebo_server/target/
+kakebo_server/.mvn/
+kakebo_server/mvnw
+kakebo_server/mvnw.cmd
+
+# Flutter (kakebo_app) - Para cuando lo creemos
+kakebo_app/.dart_tool/
+kakebo_app/.build/
+kakebo_app/build/
+kakebo_app/.pub-cache/
+kakebo_app/.pub/
+kakebo_app/ephemeral/
